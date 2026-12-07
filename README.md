@@ -133,16 +133,6 @@ Stratégie de gouvernance de la sécurité d'une infrastructure hybride.
 </tr>
 </table>
 
-## Expérience
-
-| Période | Rôle | Structure |
-|---|---|---|
-| Sept. 2026 → aujourd'hui | Analyste cybersécurité – Security Operations & Awareness (alternance) | NETOPTIMA SOLUTIONS |
-| Juil. – août 2026 | DevSecOps (stage) | RÉSEAU LOCAL |
-| Mars – juin 2026 | Analyste SOC (stage) | Département du Val-de-Marne |
-| Févr. – juil. 2025 | Red Team (stage) | DXC Technology Maroc |
-| Sept. 2024 – mai 2025 | Assistante de recherche IA & cybersécurité | Al Akhawayn University |
-
 ## Certifications
 
 - **ISO/IEC 27001:2022** Information Security Associate — SkillFront
