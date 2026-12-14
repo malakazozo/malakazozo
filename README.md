@@ -4,7 +4,7 @@
 
 <a href="https://www.linkedin.com/in/malak-azeba-618a07263/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <img src="https://img.shields.io/badge/EFREI-MSc%20Cybersecurity%20%26%20AI-1d4ed8?style=for-the-badge" alt="EFREI">
-<img src="https://img.shields.io/badge/Alternance-NETOPTIMA%20SOLUTIONS-0f766e?style=for-the-badge" alt="Alternance">
+
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## À propos
 
-Étudiante en **Master Cybersécurité & IA à l'EFREI (2025–2027)**, en alternance chez **NETOPTIMA SOLUTIONS** comme analyste cybersécurité (opérations de sécurité & sensibilisation).
+Étudiante en **Master Cybersécurité & IA à l'EFREI (2025–2027)**, en alternance Cybersécurité (opérations de sécurité & sensibilisation).
 
 Je travaille des deux côtés de la sécurité : **défense** (SOC, détection, réponse aux incidents, gouvernance) et **offensif** (Red Team chez DXC Technology Maroc). Je construis des dispositifs de bout en bout, de l'analyse de risque jusqu'à la validation sur maquette, et j'utilise le développement (API, DevSecOps, IA locale) pour automatiser et relier les outils.
 
